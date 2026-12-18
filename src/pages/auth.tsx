@@ -70,7 +70,7 @@ function LoginForm() {
             <FormItem>
               <FormLabel>Email address</FormLabel>
               <FormControl>
-                <Input type="email" placeholder="redacted@example.invalid" {...field} data-testid="input-email-login" />
+                <Input type="email" placeholder="you@example.com" {...field} data-testid="input-email-login" />
               </FormControl>
               <FormMessage />
             </FormItem>
@@ -160,7 +160,7 @@ function RegisterForm() {
             <FormItem>
               <FormLabel>Email address</FormLabel>
               <FormControl>
-                <Input type="email" placeholder="redacted@example.invalid" {...field} data-testid="input-email-register" />
+                <Input type="email" placeholder="you@example.com" {...field} data-testid="input-email-register" />
               </FormControl>
               <FormMessage />
             </FormItem>
